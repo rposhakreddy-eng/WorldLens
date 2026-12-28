@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">WorldLens</string>
+    <string name="chip_text">CASE STUDY 2 · INFORMATION DISPLAY</string>
+    <string name="title_text">WorldLens</string>
+    <string name="subtitle_text">India, the world, great figures and the great oceans.</string>
+    <string name="search_hint">Search places, figures, oceans…</string>
+    <string name="featured_text">Featured for you</string>
+    <string name="footer_text">Module 1 · Case Study 2 · Simple Information Display App</string>
+</resources>

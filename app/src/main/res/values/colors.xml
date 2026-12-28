@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_primary">#0F766E</color>
+    <color name="app_accent">#D97706</color>
+    <color name="app_background">#07111F</color>
+    <color name="app_surface">#0D2034</color>
+    <color name="app_on_surface">#F8FAFC</color>
+    <color name="ic_launcher_background">#07111F</color>
+</resources>

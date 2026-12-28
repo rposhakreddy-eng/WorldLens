@@ -1,0 +1,35 @@
+WorldLens — Case Study 2 (Static Information Display) — FINAL, version 3.0
+All requirements completed:
+
+PROBLEM STATEMENT
+[x] Static information about places/figures: text, image, external links
+[x] TextViews for text, ImageViews for images
+[x] Linkify clickable Wikipedia links
+[x] Scrolling when content exceeds the screen
+[x] CardView content grouping
+[x] Image scaling explored (centerCrop vs fitCenter demo on detail screen)
+
+YOUR REQUIREMENTS
+[x] Completely different professional background/format
+[x] App icon: your globe image (Taj Mahal, Eiffel Tower, Statue of
+    Liberty, Colosseum, pyramids) — launcher, round and adaptive icon
+[x] Voice command working (microphone permission + recogniser fix)
+[x] Voice Agent: say only a country or city name -> all famous places
+    in that country/city are shown and spoken back
+[x] Famous places added by country: 92 places total
+[x] Real original images for every place/statue, embedded in the app
+    (Taj Mahal uses your photo) — no fake/AI/drawn images anywhere
+[x] Read aloud: tap -> choose Telugu / Hindi / English -> reads only
+    in that preferred language (choice remembered)
+[x] Inner UI professional like a big software company: clean solid
+    surfaces, one primary colour, no emojis, no decorative gradients
+
+EXTRAS KEPT
+[x] Map home with pins, search, favourites, history, AI Guide,
+    translator, 12 languages
+
+HOW TO RUN
+1. Unzip this folder.
+2. Open the "WorldLens" folder in Android Studio.
+3. Wait for Gradle sync, connect your phone, press Run.
+4. Allow microphone permission when you first tap Voice Agent.

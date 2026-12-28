@@ -1,0 +1,6 @@
+WorldLens v3.0 — professional inner UI
+Clean corporate design system: solid navy surfaces, hairline borders,
+single blue primary colour, consistent 14-18dp corners, no emojis,
+no decorative gradients/orbs, and NO AI/drawn images anywhere —
+only real embedded photos of all 92 places. Voice Agent by
+country/city, read aloud Telugu/Hindi/English.
